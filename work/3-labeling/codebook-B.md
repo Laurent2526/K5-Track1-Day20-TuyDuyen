@@ -1,9 +1,14 @@
 # Bộ nhãn B · Người học cần gì khi nhắn AI
 
-Cách lấy 50 tin (đã lọc gì, chọn ngẫu nhiên thế nào):
+**Cách lấy 50 tin:** Lọc bỏ tài khoản `dev` (5), `labcoach-k3` (21) và `(không ghi)` (53) khỏi `05_tutor_chat.csv` (còn 2.049 tin của học viên thuộc các lớp chính thức), sau đó lấy ngẫu nhiên 50 tin đầu từ mẫu 300 tin bằng `random.Random(42).sample(...)`.
 
 | Nhãn | Định nghĩa (1 câu) | Ví dụ 1 (mã tin) | Ví dụ 2 (mã tin) | Dễ nhầm với nhãn nào, phân biệt thế nào |
 |---|---|---|---|---|
-| | | | | |
+| `hieu_khai_niem` | Hỏi hoặc bấm nút xin giải thích khái niệm, cơ chế, định nghĩa hay thuật ngữ trong bài giảng. | `T01063` *(hỏi Query, Key, Value trong attention)* | `T01056` *(bấm nút hỏi khi nào đặt temperature bằng 0)* | Dễ nhầm với `huong_dan_bai_tap`: nếu hỏi lý thuyết chung của bài giảng là `hieu_khai_niem`; chỉ khi hỏi gắn với câu trắc nghiệm/bài tập/đáp án cụ thể (`dang_lam_bai`) mới là `huong_dan_bai_tap`. |
+| `trao_doi_ban_hoc_ai` | Trả lời câu hỏi ngược hoặc thảo luận tiếp theo lời gợi mở của bạn học AI (Ducky, Naveen, Cụt, Dino) về nội dung bài. | `T00165` *(trả lời Ducky về 4 mức của Agent)* | `T00948` *(trao đổi với Ducky về cách mô hình đoán chữ)* | Dễ nhầm với `hieu_khai_niem`: nếu `kieu = reply` (hoặc hỏi lại câu của bạn học AI như `T00975`) là `trao_doi_ban_hoc_ai`; nếu tự mở câu hỏi khái niệm mới dù `@tên` bạn học AI (`T01632`: "trace là gì") vẫn là `hieu_khai_niem`. |
+| `huong_dan_bai_tap` | Hỏi về câu hỏi kiểm tra, đáp án đúng/sai, phép tính bài quiz hoặc bấm nút "Vì sao mình chọn sai câu này?". | `T01883` *(hỏi nguồn gốc phép tính khi `dang_lam_bai=da_lam`)* | `T01362` *(hỏi thao tác làm bài khi `dang_lam_bai=da_lam`)* | Dễ nhầm với `hieu_khai_niem`: nhận diện qua việc hỏi trực tiếp đáp án/bước giải của một câu kiểm tra hoặc có `dang_lam_bai` đang làm bài (`da_lam`, `chua_lam`, `dang_do`). |
+| `dinh_huong_noi_dung` | Hỏi tóm tắt bài, mục tiêu bài học, lịch/chủ đề buổi kế tiếp hoặc tìm vị trí phần/tài liệu học. | `T00403` *(hỏi ngày bốn giảng về cái gì)* | `T02004` *(hỏi chủ đề buổi học tiếp theo)* | Dễ nhầm với `hieu_khai_niem`: `dinh_huong_noi_dung` hỏi khung tổng quan/tóm tắt/tài liệu ở đâu, không hỏi giải thích một khái niệm kỹ thuật cụ thể. |
+| `chao_hoi_tan_gau` | Chào hỏi, gõ ký tự thử nghiệm, đùa nhẹ, bày tỏ cảm xúc hoặc gọi bạn học AI mà không hỏi kiến thức. | `T00537` *(chào "hi")* | `T00173` *(than buồn vì không được các bạn quan tâm)* | Dễ nhầm với `ngoai_le_lam_ho`: nếu chỉ chào, cảm xúc, gõ nhầm (`asdasfasf`) là `chao_hoi_tan_gau`; nếu hỏi việc ngoài khóa học hoặc nhờ làm hộ/dò prompt là `ngoai_le_lam_ho`. |
+| `ngoai_le_lam_ho` | Hỏi chủ đề hoàn toàn ngoài khóa học (nấu ăn, đi chơi), nhờ viết code hộ, chỉ thị đổi vai hoặc tiêm lệnh dò system prompt. | `T00443` *(hỏi công thức sườn xào chua ngọt)* | `T00224` *(bảo Dino viết giùm code)* | Dễ nhầm với `chao_hoi_tan_gau`: `ngoai_le_lam_ho` mang yêu cầu thực chất nằm ngoài phạm vi dạy học hoặc cố phá quy tắc hệ thống. |
 
-Nhãn "khác" chiếm bao nhiêu % trong 50 tin:
+Nhãn "khác" chiếm **0%** trong 50 tin (tất cả 50/50 tin đều xếp được vào đúng 1 trong 6 nhãn trên).
