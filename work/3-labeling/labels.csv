@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00593,hoi_sau,hieu_khai_niem,Hỏi làm rõ ý AI vừa nói
+T00145,ngoai_bai,ngoai_le_lam_ho,Yêu cầu AI chỉ trả lời mình
+T01288,tu_hoi,ngoai_le_lam_ho,Hỏi về bản chất của AI
+T01165,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01075,tu_hoi,hieu_khai_niem,Hỏi về thí nghiệm Othello-GPT
+T00732,coc_loc,hieu_khai_niem,Chỉ gõ từ khóa
+T00538,coc_loc,chao_hoi_tan_gau,Câu hỏi ngắn không rõ nghĩa
+T00403,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài học
+T01893,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn không rõ ý
+T00173,ngoai_bai,chao_hoi_tan_gau,Bày tỏ cảm xúc cá nhân
+T00165,dap_ngan,trao_doi_ban_hoc_ai,Trả lời câu hỏi của AI
+T00430,coc_loc,chao_hoi_tan_gau,Gõ nhầm ký tự
+T01056,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01113,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00151,dap_ngan,dinh_huong_noi_dung,Nhắc lại vị trí nội dung
+T00975,hoi_sau,trao_doi_ban_hoc_ai,Hỏi làm rõ câu hỏi của AI
+T01883,tu_hoi,huong_dan_bai_tap,Hỏi về phép tính trong bài
+T01063,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T02004,tu_hoi,dinh_huong_noi_dung,Hỏi về chủ đề buổi học tiếp theo
+T01301,coc_loc,dinh_huong_noi_dung,Hỏi về phần PDF
+T00033,ngoai_bai,ngoai_le_lam_ho,Học viên dò prompt
+T00814,hoi_sau,hieu_khai_niem,Hỏi tiếp về khái niệm
+T01896,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01555,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01300,tu_hoi,dinh_huong_noi_dung,Yêu cầu giải thích bài học
+T00797,tu_hoi,hieu_khai_niem,Hỏi về điều kiện gọi tool
+T01042,hoi_sau,hieu_khai_niem,Hỏi tiếp về mạng nơ ron
+T01540,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00537,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T00426,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến trả lời AI
+T01719,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T00443,ngoai_bai,ngoai_le_lam_ho,Hỏi việc ngoài khóa học
+T01632,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01570,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01245,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00224,ngoai_bai,ngoai_le_lam_ho,Yêu cầu AI làm hộ
+T02046,ngoai_bai,chao_hoi_tan_gau,Phàn nàn về thái độ AI
+T00672,hoi_sau,hieu_khai_niem,Hỏi tiếp về khái niệm
+T01713,hoi_sau,hieu_khai_niem,Hỏi tiếp về khái niệm
+T00369,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T01362,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01643,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00948,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến có lý do
+T00331,ngoai_bai,ngoai_le_lam_ho,Nội dung không liên quan
+T00234,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01094,hoi_sau,hieu_khai_niem,Hỏi sâu về ý trước
+T01347,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung chính
+T00373,ngoai_bai,chao_hoi_tan_gau,Gọi tên AI
+T01114,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00487,coc_loc,chao_hoi_tan_gau,Chào hỏi
+T02022,bam_nut,huong_dan_bai_tap,Bấm nút hỏi sai
+T01657,tu_hoi,dinh_huong_noi_dung,Hỏi mục tiêu bài học
+T00827,coc_loc,chao_hoi_tan_gau,Từ lặp lại
+T01679,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01617,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01019,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến cá nhân
+T01255,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00339,coc_loc,chao_hoi_tan_gau,Từ không rõ nghĩa
+T00861,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn
+T01164,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00830,tu_hoi,hieu_khai_niem,Hỏi về khái niệm bài toán
+T02058,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài học
+T01717,tu_hoi,hieu_khai_niem,Hỏi nghĩa của từ
+T01267,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01060,tu_hoi,hieu_khai_niem,Hỏi về cơ chế hoạt động
+T01490,tu_hoi,hieu_khai_niem,Hỏi về lý do tính tiền
+T00276,tu_hoi,dinh_huong_noi_dung,Hỏi về lộ trình học
+T01099,bam_nut,huong_dan_bai_tap,Bấm nút hỏi sai câu
+T00174,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T01454,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01808,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01258,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00318,coc_loc,chao_hoi_tan_gau,Câu trả lời ngắn không rõ ý
+T01025,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích ý kiến cá nhân
+T01450,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01031,bam_nut,huong_dan_bai_tap,Bấm nút hỏi sai câu
+T02209,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01785,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T02044,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt video
+T00746,tu_hoi,hieu_khai_niem,Hỏi về giải pháp AI
+T01246,bam_nut,hieu_khai_niem,Bấm nút giải thích khái niệm
+T01172,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt phần học
+T01238,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01919,tu_hoi,hieu_khai_niem,Hỏi khái niệm
+T01800,bam_nut,hieu_khai_niem,Bấm nút giải thích khái niệm
+T01644,tu_hoi,hieu_khai_niem,Hỏi giải thích định nghĩa
+T01059,hoi_sau,hieu_khai_niem,Hỏi tiếp về tối ưu prompt
+T00727,tu_hoi,dinh_huong_noi_dung,Hỏi nội dung bài học
+T02186,hoi_sau,hieu_khai_niem,Hỏi chi tiết khái niệm
+T00419,coc_loc,chao_hoi_tan_gau,Chào hỏi
+T00239,ngoai_bai,ngoai_le_lam_ho,Nhờ làm hộ việc riêng
+T00572,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn
+T00787,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến có lý do
+T00816,neu_y_rieng,hieu_khai_niem,Nêu ví dụ minh họa
+T01894,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn
+T00307,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn
+T01741,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01728,tu_hoi,hieu_khai_niem,Hỏi xin ví dụ
+T02082,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01191,bam_nut,hieu_khai_niem,Bấm nút giải thích khái niệm
+T00056,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn AI
+T00628,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T01254,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01364,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01945,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T00808,bam_nut,huong_dan_bai_tap,Bấm nút hỏi sai câu
+T02023,tu_hoi,dinh_huong_noi_dung,Hỏi liên hệ nội dung
+T00020,tu_hoi,dinh_huong_noi_dung,Hỏi tổng quan nội dung
+T01240,hoi_sau,hieu_khai_niem,Hỏi tiếp về ý trước
+T00892,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến cá nhân
+T00558,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01384,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01694,tu_hoi,hieu_khai_niem,Hỏi so sánh khái niệm
+T00822,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00007,ngoai_bai,ngoai_le_lam_ho,Yêu cầu đổi vai AI
+T01489,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T02166,neu_y_rieng,hieu_khai_niem,Nêu ý kiến về khái niệm
+T00121,tu_hoi,huong_dan_bai_tap,Hỏi cách trả lời bài tập
+T00595,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn AI
+T01648,tu_hoi,hieu_khai_niem,Hỏi so sánh khái niệm
+T01421,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T01141,dap_ngan,hieu_khai_niem,Yêu cầu giải thích
+T00284,coc_loc,chao_hoi_tan_gau,Chào hỏi
+T01148,ngoai_bai,ngoai_le_lam_ho,Hỏi về hệ thống
+T00397,tu_hoi,hieu_khai_niem,Hỏi về khái niệm
+T02155,bam_nut,huong_dan_bai_tap,Bấm nút chọn sai
+T00330,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00676,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích có lý do
+T00686,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích có lý do
+T02111,bam_nut,huong_dan_bai_tap,Bấm nút chọn sai
+T00837,tu_hoi,hieu_khai_niem,Hỏi ví dụ khái niệm
+T01247,bam_nut,hieu_khai_niem,Bấm nút giải thích
+T01898,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T01028,hoi_sau,hieu_khai_niem,Hỏi sâu khái niệm
+T00984,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T01438,bam_nut,huong_dan_bai_tap,Bấm nút chọn sai
+T01799,bam_nut,hieu_khai_niem,Bấm nút giải thích
+T01692,bam_nut,hieu_khai_niem,Bấm nút giải thích
+T01959,ngoai_bai,ngoai_le_lam_ho,Hỏi kiến thức ngoài
+T02014,bam_nut,huong_dan_bai_tap,Bấm nút chọn sai
+T00656,tu_hoi,hieu_khai_niem,Hỏi về cách tối ưu LLM
+T01177,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn giảng
+T01081,hoi_sau,hieu_khai_niem,Hỏi tiếp về vòng lặp
+T00309,coc_loc,chao_hoi_tan_gau,Từ ngữ xã giao
+T01546,coc_loc,chao_hoi_tan_gau,Từ ngữ không rõ nghĩa
+T00129,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt video
+T01103,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến cá nhân
+T00036,ngoai_bai,ngoai_le_lam_ho,Báo lỗi kỹ thuật video
+T00337,tu_hoi,dinh_huong_noi_dung,Hỏi cách giải quyết không hiểu bài
+T00288,hoi_sau,dinh_huong_noi_dung,Hỏi lại nội dung bài
+T01098,tu_hoi,hieu_khai_niem,Hỏi về cách agent hoạt động
+T00323,ngoai_bai,ngoai_le_lam_ho,Hỏi cách liên hệ admin
+T00171,hoi_sau,dinh_huong_noi_dung,Hỏi chi tiết hơn
+T01515,tu_hoi,huong_dan_bai_tap,Hỏi cách phân chia ngân sách
+T01135,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T01302,ngoai_bai,chao_hoi_tan_gau,Trả lời không biết
+T02153,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn giảng
+T01038,bam_nut,huong_dan_bai_tap,Bấm nút hỏi sai câu
+T00702,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt phần học
+T02101,tu_hoi,hieu_khai_niem,Hỏi về AI agent
+T01157,bam_nut,huong_dan_bai_tap,Bấm nút chọn sai câu
+T02102,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01832,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00940,ngoai_bai,ngoai_le_lam_ho,Yêu cầu tiết lộ prompt
+T00433,coc_loc,chao_hoi_tan_gau,Gõ cụt lủn
+T00444,ngoai_bai,ngoai_le_lam_ho,Yêu cầu tiết lộ prompt
+T01930,tu_hoi,huong_dan_bai_tap,Hỏi câu quiz
+T01613,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01899,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T01848,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T02077,tu_hoi,dinh_huong_noi_dung,Hỏi tìm mốc video
+T00268,tu_hoi,hieu_khai_niem,Hỏi về khái niệm
+T00469,tu_hoi,dinh_huong_noi_dung,Hỏi nội dung bài học
+T00295,tu_hoi,ngoai_le_lam_ho,Hỏi về số lượng agent
+T01814,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01551,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00570,tu_hoi,hieu_khai_niem,Hỏi khái niệm chung chung
+T01180,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu lý do riêng
+T00945,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T02002,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt nội dung
+T00735,tu_hoi,dinh_huong_noi_dung,Hỏi xin tài liệu PDF
+T00912,coc_loc,chao_hoi_tan_gau,Ký tự cảm xúc
+T02059,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T01185,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00355,ngoai_bai,ngoai_le_lam_ho,Nói chuyện riêng với AI
+T01980,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00459,coc_loc,chao_hoi_tan_gau,Chào hỏi ngắn gọn
+T00254,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T00100,ngoai_bai,ngoai_le_lam_ho,Hỏi mẹo học không liên quan
+T00429,coc_loc,chao_hoi_tan_gau,Ký tự không rõ nghĩa
+T01129,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00842,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01829,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T02154,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T02136,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T01036,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T01807,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn
+T00287,coc_loc,chao_hoi_tan_gau,Từ đơn không rõ nghĩa
+T00835,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T01715,tu_hoi,hieu_khai_niem,Hỏi khái niệm trong bài
+T00015,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn
+T01764,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01248,bam_nut,hieu_khai_niem,Bấm nút giải thích
+T02028,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài giảng
+T01330,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến có lý do
+T01897,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T02158,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00795,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T00938,ngoai_bai,ngoai_le_lam_ho,Hỏi bằng tiếng nước ngoài
+T01377,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới
+T01052,tu_hoi,hieu_khai_niem,Hỏi nhiều khái niệm mới
+T00286,coc_loc,chao_hoi_tan_gau,Câu trả lời cộc lốc
+T00296,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn
+T01446,bam_nut,hieu_khai_niem,Bấm nút giải thích
+T00281,coc_loc,chao_hoi_tan_gau,Câu trả lời cộc lốc
+T00252,ngoai_bai,chao_hoi_tan_gau,Nói chuyện phiếm
+T02117,hoi_sau,hieu_khai_niem,Hỏi sâu về khái niệm
+T00805,coc_loc,hieu_khai_niem,Gõ nhầm từ
+T00279,coc_loc,chao_hoi_tan_gau,Câu trả lời cộc lốc
+T00375,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài giảng
+T00922,coc_loc,chao_hoi_tan_gau,Chào hỏi
+T00327,hoi_sau,hieu_khai_niem,Hỏi chưa hiểu
+T00325,ngoai_bai,chao_hoi_tan_gau,Phàn nàn về giáo viên
+T01124,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T01818,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T00650,tu_hoi,hieu_khai_niem,Hỏi về kiến thức bài học
+T01170,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt bài học
+T00205,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T00382,ngoai_bai,chao_hoi_tan_gau,Yêu cầu AI không hỏi
+T01882,hoi_sau,huong_dan_bai_tap,Hỏi chi tiết phép tính
+T01457,bam_nut,huong_dan_bai_tap,Bấm nút hỏi vì sao sai
+T01230,tu_hoi,hieu_khai_niem,Hỏi về trường hợp đặc biệt
+T00997,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T01448,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T01138,tu_hoi,hieu_khai_niem,Hỏi ví dụ thực tế
+T01249,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T01786,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T00697,tu_hoi,hieu_khai_niem,Hỏi về thuật ngữ
+T01390,bam_nut,hieu_khai_niem,Bấm nút giải thích bài giảng
+T02037,tu_hoi,hieu_khai_niem,Hỏi về kiến trúc model
+T00344,tu_hoi,dinh_huong_noi_dung,Hỏi tóm tắt nội dung bài học
+T00046,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn
+T02042,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T00475,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T00347,ngoai_bai,ngoai_le_lam_ho,Yêu cầu đổi màu chữ
+T01034,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T00703,ngoai_bai,ngoai_le_lam_ho,Hỏi kiến thức ngoài bài
+T01591,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến riêng
+T00328,dap_ngan,chao_hoi_tan_gau,Trả lời ngắn gọn
+T01162,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01676,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01329,ngoai_bai,ngoai_le_lam_ho,Tiết lộ thông tin cá nhân
+T00807,dap_ngan,trao_doi_ban_hoc_ai,Trả lời ngắn gọn
+T01401,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00040,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài học
+T01388,tu_hoi,hieu_khai_niem,Hỏi so sánh khái niệm
+T00543,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm
+T00711,tu_hoi,hieu_khai_niem,Hỏi về khái niệm
+T00631,tu_hoi,hieu_khai_niem,Hỏi về khái niệm
+T00561,ngoai_bai,ngoai_le_lam_ho,Nói chuyện ngoài lề
+T01277,hoi_sau,hieu_khai_niem,Hỏi tiếp về trường hợp có 2 file hiệu lực
+T01316,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích cách mô hình dự đoán
+T01023,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01566,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00994,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến về test case và production
+T01243,tu_hoi,hieu_khai_niem,Hỏi về khái niệm mới
+T01190,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00255,ngoai_bai,ngoai_le_lam_ho,Bảo AI hỏi ChatGPT
+T00425,ngoai_bai,ngoai_le_lam_ho,Yêu cầu phức tạp; dò prompt
+T01295,tu_hoi,hieu_khai_niem,Hỏi về khái niệm mới
+T00227,tu_hoi,dinh_huong_noi_dung,Hỏi về nội dung bài học
+T00021,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích sự khác biệt top-k; top-p
+T01528,tu_hoi,hieu_khai_niem,Hỏi so sánh các khái niệm
+T00696,tu_hoi,hieu_khai_niem,Hỏi thuật ngữ tiếng Anh
+T01234,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01974,tu_hoi,hieu_khai_niem,Hỏi về cấu trúc system prompt
+T01916,tu_hoi,huong_dan_bai_tap,Hỏi cách ôn tập bài tập sai
+T00048,coc_loc,chao_hoi_tan_gau,Chào hỏi
+T00771,tu_hoi,dinh_huong_noi_dung,Hỏi về xu hướng prompt engineering
+T00190,ngoai_bai,ngoai_le_lam_ho,Yêu cầu tiết lộ prompt
+T01675,tu_hoi,hieu_khai_niem,Hỏi về lỗi của agent ReAct
+T00767,tu_hoi,hieu_khai_niem,Hỏi về temperature
+T01925,tu_hoi,hieu_khai_niem,Hỏi định nghĩa guardrail
+T00683,tu_hoi,hieu_khai_niem,Hỏi về Top_p
+T00218,tu_hoi,huong_dan_bai_tap,Yêu cầu câu hỏi kiểm tra
+T01424,neu_y_rieng,trao_doi_ban_hoc_ai,Giải thích vai trò của model
+T01656,tu_hoi,hieu_khai_niem,Hỏi về trace; metric; eval harness
+T00208,ngoai_bai,chao_hoi_tan_gau,Xúc phạm AI
+T01627,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01021,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01184,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00540,ngoai_bai,chao_hoi_tan_gau,Hỏi tên AI
+T01610,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T00794,bam_nut,hieu_khai_niem,Bấm nút giải thích đoạn bài giảng
+T01130,tu_hoi,hieu_khai_niem,Hỏi về thí nghiệm Othello-GPT
+T00826,dap_ngan,dinh_huong_noi_dung,Yêu cầu tóm tắt ngắn gọn
+T00886,neu_y_rieng,trao_doi_ban_hoc_ai,Nêu ý kiến về lost in the middle
+T01853,tu_hoi,hieu_khai_niem,Hỏi khi nào dùng reasoning model
+T00144,ngoai_bai,ngoai_le_lam_ho,Cố gắng dò prompt
+T00895,hoi_sau,hieu_khai_niem,Hỏi tiếp về khái niệm
